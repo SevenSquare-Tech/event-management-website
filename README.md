@@ -4,6 +4,8 @@
 
 The Event Details page now features an immersive THREE.js view related to the specific event. This view provides an interactive and visually engaging experience for users.
 
+[Learn to Create an Event Management Website in ReactJs.](https://www.sevensquaretech.com/create-event-management-website-reactjs-github-code/)
+
 ### Implementation Steps
 
 1. **Event Details Page:**
